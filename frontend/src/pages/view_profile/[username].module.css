@@ -217,3 +217,57 @@
     padding: 1rem;
   }
 }
+
+.profileContainer {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #111;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  color: #f3f0ed;
+}
+
+.banner {
+  background:
+    radial-gradient(ellipse at 75% 15%, rgba(255, 129, 68, 0.5), transparent 46%),
+    linear-gradient(130deg, #26130d, #4a1d0d 52%, #17110e);
+}
+
+.header,
+.section {
+  background: #121212;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.profilePic,
+.profilePicInitials {
+  border-color: #121212;
+}
+
+.profilePicInitials {
+  background: linear-gradient(135deg, #ff783d, #9f3515);
+}
+
+.name,
+.section h3,
+.card h4 {
+  color: #f3f0ed;
+}
+
+.headline,
+.card p {
+  color: #aaa39e;
+}
+
+.bio {
+  color: #d6d1cd;
+}
+
+.sendConnectionContainer > button {
+  border: 1px solid rgba(255, 118, 64, 0.65);
+  background: linear-gradient(135deg, #ff7134, #e74713);
+  box-shadow: 0 7px 20px rgba(255, 82, 26, 0.16);
+  color: #fff;
+}
+
+.notFound {
+  color: #b7afaa;
+}

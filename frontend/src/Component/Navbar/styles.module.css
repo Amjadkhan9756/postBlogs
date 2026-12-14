@@ -72,3 +72,65 @@ font-size: clamp(1rem, 5vw, 1.3rem);
 }
 
 }
+
+.container {
+    padding: 1.15rem clamp(1rem, 4vw, 3.5rem);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(8, 8, 8, 0.76);
+    backdrop-filter: blur(18px);
+}
+
+.navBar {
+    width: min(100%, 1440px);
+    margin: 0 auto;
+}
+
+.proConnect {
+    color: #f7f5f3;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -0.055em;
+}
+
+.proConnect::before {
+    content: '';
+    display: inline-block;
+    width: 0.68rem;
+    height: 0.68rem;
+    margin: 0 0.55rem 0.06rem 0;
+    border-radius: 2px 8px 2px 2px;
+    background: linear-gradient(135deg, #ff8545, #ff4d1a);
+    box-shadow: 0 0 18px rgba(255, 87, 30, 0.6);
+    vertical-align: middle;
+}
+
+.buttonJoin {
+    padding: 0.65rem 1.15rem;
+    border: 1px solid rgba(255, 105, 50, 0.4);
+    border-radius: 999px;
+    background: rgba(255, 90, 31, 0.12);
+    color: #ff9a70;
+    font-size: 0.82rem;
+    font-weight: 700;
+    transition: background 160ms ease, border-color 160ms ease;
+}
+
+.buttonJoin:hover {
+    border-color: rgba(255, 105, 50, 0.75);
+    background: rgba(255, 90, 31, 0.2);
+}
+
+@media only screen and (max-width: 600px) {
+    .container {
+        padding: 0.9rem 1rem;
+    }
+
+    .proConnect {
+        font-size: 1.15rem;
+    }
+
+    .buttonJoin {
+        padding: 0.55rem 0.9rem;
+    }
+}

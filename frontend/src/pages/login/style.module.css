@@ -122,3 +122,93 @@ min-width: 0;
         gap: 1rem;
     }
 }
+
+.container {
+    position: relative;
+    background:
+        radial-gradient(ellipse at 50% 30%, rgba(255, 82, 28, 0.1), transparent 38rem),
+        transparent;
+    color: #f5f3f1;
+}
+
+.cardContainer {
+    min-height: min(72vh, 650px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 22px;
+    background: #111;
+    box-shadow: 0 25px 90px rgba(0, 0, 0, 0.52), 0 0 80px rgba(255, 78, 20, 0.055);
+}
+
+.cardContainer_left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #f4f2f0;
+}
+
+.cardleft_heading {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    letter-spacing: -0.05em;
+}
+
+.cardContainer_right {
+    background:
+        radial-gradient(ellipse at 75% 15%, rgba(255, 125, 62, 0.3), transparent 45%),
+        linear-gradient(145deg, #21120d, #35160d 55%, #15100e);
+    color: #e6dfdb;
+    text-align: center;
+}
+
+.inputField {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 11px;
+    background: #191919;
+    color: #f7f5f3;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.inputField::placeholder {
+    color: #89827e;
+}
+
+.inputField:focus {
+    border-color: rgba(255, 112, 62, 0.7);
+    box-shadow: 0 0 0 3px rgba(255, 90, 31, 0.1);
+}
+
+.buttonWithOutline {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 11px;
+    background: #1c1c1c;
+    color: #f5f3f1;
+    transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.buttonWithOutline:hover {
+    border-color: rgba(255, 108, 55, 0.5);
+    background: #28201d;
+}
+
+form .buttonWithOutline {
+    border: 0;
+    background: linear-gradient(135deg, #ff7134, #e74713);
+    box-shadow: 0 7px 20px rgba(255, 82, 26, 0.2);
+    color: #fff;
+    font-weight: 700;
+}
+
+form .buttonWithOutline:hover {
+    background: linear-gradient(135deg, #ff8148, #f2541e);
+    transform: translateY(-1px);
+}
+
+@media only screen and (max-width: 600px) {
+    .cardContainer {
+        border-radius: 18px;
+    }
+
+    .cardContainer_right {
+        min-height: 170px;
+    }
+}

@@ -1,102 +1,105 @@
-.container{
-
-    font-family:"Poppins";
-    padding: clamp(1rem, 4vw, 4rem);
+.container {
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 4.5rem);
+  font-family: 'Manrope', sans-serif;
 }
 
-.mainContainer{
-display: flex;
-justify-content: center;
-align-items: center;
-gap: clamp(1.5rem, 5vw, 4rem);
-padding-inline: clamp(0rem, 2vw, 2rem);
-min-height: min(80vh, 760px);
+.mainContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+  min-height: min(78vh, 760px);
+  padding-inline: clamp(0rem, 3vw, 3rem);
 }
 
-.container_Left{
-    flex: 0.5;
-    min-width: 0;
-}
-.container_right{
-    flex: 0.5;
-    min-width: 0;
-}
-.container_Left >p:nth-child(1){
-    font-size: clamp(2rem, 4.5vw, 2.9rem);
-    font-weight: bold;
+.container_Left,
+.container_right {
+  flex: 1;
+  min-width: 0;
 }
 
-.container_Left >p:nth-child(2){
-    color:#4d4d4d;
-    font-size: clamp(1.1rem, 2.6vw, 1.7rem);
-}
-.container_Left >div.buttonJoin{
-    width: fit-content;
-    cursor: pointer;
-    user-select: none;
-    transition: all 0.2s;
-    margin-top: 0.8rem;
-   font-size: 1.4rem;
-   background-color: rgb(197, 44, 208);
-   color : white;
-   padding-inline: 1.2rem;
-   padding-block: 0.6rem;
-   border-radius: 20px;
+.container_Left > p:nth-child(1) {
+  max-width: 680px;
+  color: #f7f5f3;
+  font-size: clamp(2.5rem, 5.2vw, 4.6rem);
+  font-weight: 700;
+  letter-spacing: -0.065em;
+  line-height: 1.08;
 }
 
-
-
-
-@media only  screen and (max-width:600px) {
-    .mainContainer{
-        flex-direction: column;
-        gap: 2rem;
-        min-height: 0;
-        padding-top: 1rem;
-    }
-    .container_Left{
-        padding-bottom: 1.3rem;
-        flex: auto;
-        width: 100%;
-        
-    }
-
-    .container_right{
-        flex: auto;
-        width: 100%;
-        
-    }
-
-        .container_right img{
-            width: 100%;
-        
-        
-    }
-
-    @media only screen and (min-width:601px) and (max-width:900px) {
-        .mainContainer {
-            min-height: 65vh;
-        }
-    }
-
-
-
-
-.buttonJoin p{
-    
-    width: fit-content;
-    cursor: pointer;
-    user-select: none;
-    transition: all 0.2s;
-    margin-top: 0.2rem;
-   font-size: 1rem;
-   background-color: rgb(197, 44, 208);
-   color : white;
-   padding-inline: 1rem;
-   
-   border-radius: 10px;
-
-
-}
+.container_Left > p:nth-child(2) {
+  max-width: 540px;
+  margin-top: 1.2rem;
+  color: #a7a3a0;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.65;
 }
 
+.container_Left > div.buttonJoin {
+  width: fit-content;
+  margin-top: 2rem;
+  padding: 0.9rem 1.6rem;
+  border: 1px solid rgba(255, 143, 88, 0.6);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff6a2a, #e74411);
+  box-shadow: 0 8px 30px rgba(255, 77, 20, 0.24);
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  user-select: none;
+}
+
+.container_Left > div.buttonJoin:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 36px rgba(255, 77, 20, 0.34);
+}
+
+.buttonJoin p {
+  font-size: inherit;
+}
+
+.container_right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container_right img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 22px 65px rgba(255, 79, 24, 0.14));
+}
+
+@media only screen and (max-width: 700px) {
+  .container {
+    padding: 1rem 1.25rem 2.5rem;
+  }
+
+  .mainContainer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2.25rem;
+    min-height: 0;
+    padding: 2.5rem 0 0;
+  }
+
+  .container_Left,
+  .container_right {
+    width: 100%;
+    flex: auto;
+  }
+
+  .container_right img {
+    width: 100% !important;
+  }
+}
+
+@media only screen and (min-width: 701px) and (max-width: 900px) {
+  .mainContainer {
+    min-height: 65vh;
+  }
+}

@@ -687,3 +687,135 @@
     font-size: 0.7rem;
   }
 }
+
+.homeContainer {
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 85, 28, 0.055), transparent 38rem),
+        #090909;
+    color: #f4f2f0;
+}
+
+.homeContainer_left,
+.homeContainer_extraContainer {
+    background: rgba(13, 13, 13, 0.82);
+}
+
+.sidebarOption {
+    color: #a4a09d;
+}
+
+.sidebarOption:hover {
+    background: rgba(255, 255, 255, 0.055);
+    color: #fff;
+}
+
+.activeSidebarOption {
+    background: rgba(255, 90, 31, 0.12);
+    color: #ff8a5b;
+}
+
+.profileSummary,
+.profileSummaryBody,
+.createPostContainer,
+.singleCard {
+    border-color: rgba(255, 255, 255, 0.09);
+    background: #121212;
+    color: #f4f2f0;
+    box-shadow: var(--shadow-card);
+}
+
+.profileCover {
+    background:
+        radial-gradient(ellipse at 75% 0%, rgba(255, 130, 70, 0.48), transparent 55%),
+        linear-gradient(135deg, #21120d, #421b0e 55%, #16110f);
+}
+
+.profileSummaryAvatar {
+    border-color: #121212;
+    background: #392015;
+}
+
+.profileSummary h3,
+.profileSummaryEducation h4,
+.profileSummaryEducation strong {
+    color: #f4f2f0;
+}
+
+.profileSummaryEducation,
+.profileSummaryAbout,
+.optionContainer {
+    border-color: rgba(255, 255, 255, 0.09);
+}
+
+.profileSummaryEducation span,
+.profileSummary p {
+    color: #a19c98;
+}
+
+.profileSummary span {
+    border-color: rgba(255, 105, 50, 0.45);
+    color: #ff9469;
+}
+
+.textareaOfContent {
+    color: #f5f3f1;
+}
+
+.textareaOfContent::placeholder {
+    color: #85807c;
+}
+
+.avatarInitials {
+    background: linear-gradient(135deg, #ff783d, #9f3515);
+}
+
+.Fab,
+.uploadButton,
+.PostCommnetContainer_commentBtn {
+    background: linear-gradient(135deg, #ff7134, #e74713);
+    color: #fff;
+}
+
+.singleCard_profileContainer p,
+.singleCard_profileContainer > div:last-child > p:nth-of-type(2) {
+    color: #f0eeec;
+}
+
+.optionContainer {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.optionContainer > div,
+.optionContainer > button,
+.optionContainer > div > svg,
+.optionContainer > button > svg {
+    color: #bcb7b3;
+}
+
+.AllCommentsContainer,
+.shareDialog {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: #141414;
+    color: #f4f2f0;
+}
+
+.postCommnetContainer > input {
+    border-color: rgba(255, 255, 255, 0.13);
+    background: #1b1b1b;
+    color: #f4f2f0;
+}
+
+.shareOptions a,
+.shareOptions button {
+    border-color: rgba(255, 255, 255, 0.12);
+    background: #1d1d1d;
+    color: #f4f2f0;
+}
+
+@media only screen and (max-width: 700px) {
+    .homeContainer_left {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(12, 12, 12, 0.95);
+        backdrop-filter: blur(18px);
+    }
+}

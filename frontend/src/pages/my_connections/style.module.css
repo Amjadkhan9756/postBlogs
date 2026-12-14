@@ -87,3 +87,35 @@ color :rgb(3,93,183,0.903);
     min-height: 3rem;
   }
 }
+
+.userCard {
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 16px;
+    background: #121212;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+    color: #f4f2f0;
+    transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.userCard:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 107, 53, 0.36);
+    background: #171412;
+}
+
+.connectionAvatarInitials {
+    background: linear-gradient(135deg, #ff783d, #9f3515);
+}
+
+.connectedBtn {
+    border: 1px solid rgba(255, 112, 62, 0.55);
+    border-radius: 999px;
+    background: rgba(255, 90, 31, 0.12);
+    color: #ff9a70;
+    font-weight: 700;
+    transition: background 160ms ease;
+}
+
+.connectedBtn:hover {
+    background: rgba(255, 90, 31, 0.22);
+}

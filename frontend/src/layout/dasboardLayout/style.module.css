@@ -585,3 +585,174 @@
     padding-left: 0.5rem;
   }
 }
+
+.homeContainer {
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 85, 28, 0.055), transparent 38rem),
+        #090909;
+    color: #f4f2f0;
+}
+
+.homeContainer_left,
+.homeContainer_extraContainer {
+    border-color: rgba(255, 255, 255, 0.08);
+    background: rgba(13, 13, 13, 0.82);
+}
+
+.sidebarOption {
+    color: #a4a09d;
+}
+
+.sidebarOption:hover {
+    background: rgba(255, 255, 255, 0.055);
+    color: #fff;
+}
+
+.activeSidebarOption {
+    background: rgba(255, 90, 31, 0.12);
+    color: #ff8a5b;
+}
+
+.profileSummary,
+.profileSummaryBody {
+    border-color: var(--border);
+    background: #121212;
+    color: var(--text);
+}
+
+.profileCover {
+    background:
+        radial-gradient(ellipse at 75% 0%, rgba(255, 130, 70, 0.48), transparent 55%),
+        linear-gradient(135deg, #21120d, #421b0e 55%, #16110f);
+}
+
+.profileSummaryAvatar {
+    border-color: #121212;
+    background: #392015;
+}
+
+.profileSummary h3,
+.profileSummaryEducation h4,
+.profileSummaryEducation strong {
+    color: #f4f2f0;
+}
+
+.profileSummaryEducation,
+.profileSummaryAbout {
+    border-color: var(--border);
+}
+
+.profileSummaryEducation span,
+.profileSummary p {
+    color: #a19c98;
+}
+
+.profileSummary span {
+    border-color: rgba(255, 105, 50, 0.45);
+    color: #ff9469;
+}
+
+.createPostContainer,
+.singleCard {
+    border-color: rgba(255, 255, 255, 0.09);
+    background: #121212;
+    box-shadow: var(--shadow-card);
+}
+
+.createPostContainer:focus-within {
+    border-color: rgba(255, 99, 45, 0.55);
+    box-shadow: 0 0 0 3px rgba(255, 90, 31, 0.08), var(--shadow-card);
+}
+
+.textareaOfContent {
+    color: #f5f3f1;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.textareaOfContent::placeholder {
+    color: #85807c;
+}
+
+.avatarInitials {
+    background: linear-gradient(135deg, #ff783d, #9f3515);
+}
+
+.Fab,
+.uploadButton {
+    background: linear-gradient(135deg, #ff7134, #e74713);
+    box-shadow: 0 5px 18px rgba(255, 82, 26, 0.24);
+}
+
+.singleCard_profileContainer p,
+.postDeleteIconContainer p,
+.singleCard_profileContainer > div:last-child > p:nth-of-type(2) {
+    color: #f0eeec;
+}
+
+.singleCard_profileContainer > div:last-child > p:first-of-type {
+    color: #928d89;
+}
+
+.optionContainer {
+    border-color: rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.optionContainer > div,
+.optionContainer > button,
+.optionContainer > div > svg,
+.optionContainer > button > svg {
+    color: #bcb7b3;
+}
+
+.optionContainer > div:hover,
+.optionContainer > button:hover {
+    color: #ff8a5b;
+}
+
+.AllCommentsContainer,
+.shareDialog {
+    border-color: var(--border);
+    background: #141414;
+    color: #f4f2f0;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.55);
+}
+
+.postCommnetContainer > input,
+.searchInput {
+    border-color: rgba(255, 255, 255, 0.13);
+    background: #1b1b1b;
+    color: #f4f2f0;
+}
+
+.postCommnetContainer > input::placeholder {
+    color: #88817d;
+}
+
+.PostCommnetContainer_commentBtn {
+    background: #ed511e;
+}
+
+.PostCommnetContainer_commentBtn:hover {
+    background: #ff6a30;
+}
+
+.shareOptions a,
+.shareOptions button {
+    border-color: rgba(255, 255, 255, 0.12);
+    background: #1d1d1d;
+    color: #f4f2f0;
+}
+
+.shareOptions a:hover,
+.shareOptions button:hover {
+    background: #28211e;
+}
+
+@media only screen and (max-width: 700px) {
+    .homeContainer_left {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(12, 12, 12, 0.95);
+        backdrop-filter: blur(18px);
+    }
+}
